@@ -1,7 +1,7 @@
-import { Github, Linkedin, Mail, MapPin, Calendar, ExternalLink, Facebook } from 'lucide-react';
+import { Github, Linkedin, Mail, MapPin, Calendar, ExternalLink, Facebook, Award } from 'lucide-react';
 import Layout from '@/components/Layout';
 import { cn } from '@/lib/utils';
-import techAvatar from '@/assets/tech-avatar.png';
+import techAvatar from '@/assets/nhutluan.jpg';
 
 const skills = [
   { name: 'Java', level: 90, color: 'bg-orange-500' },
@@ -53,10 +53,15 @@ const Profile = () => {
               <div className="flex-1">
                 <h1 className="mb-2 text-3xl font-bold md:text-4xl">Trần Nhựt Luân</h1>
                 <p className="mb-4 text-lg text-primary">Full-stack Developer</p>
-                <p className="mb-4 max-w-xl text-muted-foreground">
-                  Xin chào! Tôi là một lập trình viên đam mê Java và JavaScript. 
-                  Blog này là nơi tôi chia sẻ kiến thức và kinh nghiệm trong quá trình học tập và làm việc.
-                </p>
+                <p className="mb-2 max-w-xl text-lg font-medium text-foreground">
+  Xin chào! Tôi là một lập trình viên đam mê Java và JavaScript.
+</p>
+
+<p className="mb-4 max-w-xl text-xl font-semibold italic text-primary">
+  “Mỗi dòng code hôm nay là nền tảng cho phiên bản tốt hơn của ngày mai.”
+</p>
+
+
 
                 <div className="mb-6 flex flex-wrap items-center justify-center gap-4 text-sm text-muted-foreground md:justify-start">
                   <span className="flex items-center gap-1">
@@ -79,6 +84,16 @@ const Profile = () => {
                     <Github className="h-4 w-4" />
                     GitHub
                   </a>
+                  <a
+  href="https://www.credly.com/users/luan-tr-n-nh-t/edit#credly"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-2 rounded-lg bg-secondary/50 px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-secondary"
+>
+  <Award className="h-4 w-4" />
+  Chứng chỉ
+</a>
+
                   <a
                     href="https://www.facebook.com/nhut.luann"
                     target="_blank"
